@@ -1,0 +1,4 @@
+def ft_count_harvest_iterative():
+    num = int(input("Days until harvest: "))
+    for i in range(1, num + 1):
+        print("Day:",i)
